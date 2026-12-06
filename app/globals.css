@@ -237,7 +237,7 @@ p {
 .visual-frame {
   position: relative;
   overflow: hidden;
-  aspect-ratio: 1.32;
+  aspect-ratio: 1.65;
   background: #e6d5b6;
 }
 
@@ -604,7 +604,7 @@ p {
   }
 
   .visual-frame {
-    aspect-ratio: .95;
+    aspect-ratio: 1.4;
   }
 
   .section-intro {
@@ -681,7 +681,7 @@ p {
   }
 
   .visual-frame {
-    aspect-ratio: 1.2;
+    aspect-ratio: 1.45;
   }
 
   .discover-section {

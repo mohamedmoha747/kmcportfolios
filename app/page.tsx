@@ -25,70 +25,6 @@ const quickLinks = [
   },
 ];
 
-function CampusIllustration() {
-  return (
-    <svg
-      className="campus-art"
-      viewBox="0 0 760 510"
-      role="img"
-      aria-label="Illustration of a welcoming college campus"
-      xmlns="http://www.w3.org/2000/svg"
-    >
-      <defs>
-        <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0" stopColor="#f4e5c7" />
-          <stop offset="1" stopColor="#e9c994" />
-        </linearGradient>
-        <linearGradient id="building" x1="0" y1="0" x2="0" y2="1">
-          <stop offset="0" stopColor="#f9f3e7" />
-          <stop offset="1" stopColor="#e9dcc3" />
-        </linearGradient>
-      </defs>
-      <rect width="760" height="510" fill="url(#sky)" />
-      <circle cx="615" cy="111" r="52" fill="#d6a957" opacity=".8" />
-      <path
-        d="M0 338c107-52 184-25 279-45 104-22 187 26 286 3 82-19 139-3 195 19v195H0z"
-        fill="#a2a77b"
-      />
-      <path
-        d="M0 385c145-30 255-9 377-22 144-16 258 26 383-3v150H0z"
-        fill="#777d59"
-      />
-      <path d="M135 245h490v166H135z" fill="url(#building)" />
-      <path d="M105 245h550l-28-30H133z" fill="#844c37" />
-      <path d="M283 188h193v57H283z" fill="#f7eedc" />
-      <path d="m260 189 120-72 120 72z" fill="#764532" />
-      <path d="M344 137h72v52h-72z" fill="#eadfc9" />
-      <path d="M368 153h24v36h-24z" fill="#a5734a" />
-      <path d="M156 268h448v8H156z" fill="#d6c6a9" />
-      {[170, 228, 286, 344, 402, 460, 518, 576].map((x) => (
-        <g key={x}>
-          <path d={`M${x} 293h28v48h-28z`} fill="#9d7050" />
-          <path d={`M${x + 5} 299h18v34h-18z`} fill="#52645d" />
-          <path d={`M${x - 3} 289h34v6h-34z`} fill="#dccbaa" />
-          <path d={`M${x} 356h28v48h-28z`} fill="#9d7050" />
-          <path d={`M${x + 5} 362h18v34h-18z`} fill="#52645d" />
-        </g>
-      ))}
-      <path d="M352 245h56v166h-56z" fill="#e7dac2" />
-      <path d="M370 350h20v61h-20z" fill="#84533b" />
-      <path d="M0 411h760v99H0z" fill="#66704e" />
-      <path d="M256 510 368 410h24l112 100z" fill="#c6b28d" />
-      <path d="M380 510V420" stroke="#eee2c9" strokeWidth="3" strokeDasharray="12 12" />
-      <g fill="#566148">
-        <path d="M76 382c0-43 20-67 42-67s42 24 42 67z" />
-        <path d="M598 384c0-45 21-70 44-70s44 25 44 70z" />
-        <path d="M92 382h9v39h-9zm41 0h9v39h-9zm481 2h9v37h-9zm42 0h9v37h-9z" />
-      </g>
-      <g fill="#f4e5c7">
-        <circle cx="95" cy="291" r="3" />
-        <circle cx="641" cy="288" r="3" />
-        <circle cx="689" cy="305" r="2" />
-      </g>
-    </svg>
-  );
-}
-
 export default function Home() {
   return (
     <main>
@@ -151,7 +87,15 @@ export default function Home() {
 
         <div className="hero-visual">
           <div className="visual-frame">
-            <CampusIllustration />
+            <Image
+              className="campus-art"
+              src="/college-building.jpeg"
+              alt="The main entrance to Khadir Mohideen College in Adirampattinam"
+              width={1280}
+              height={640}
+              priority
+              sizes="(max-width: 600px) calc(100vw - 48px), (max-width: 860px) 50vw, 55vw"
+            />
             <div className="visual-caption">
               <span className="caption-mark">K</span>
               <span>
